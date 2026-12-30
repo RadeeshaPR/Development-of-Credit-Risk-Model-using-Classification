@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5ff3ec23-a2e0-4870-8f23-f678e05d9778" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/artifacts/model_data.joblib" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/credit_risk_model.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/credit_risk_model.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.044979590895142E-33" />
+      <entry key="MS500" value="5.462692653243414E-7" />
+      <entry key="S2" value="0.046778790878739984" />
+      <entry key="S5" value="0.5057544594550135" />
+      <entry key="S10" value="1.1937596966707946" />
+      <entry key="S30" value="2.2997876763664986" />
+      <entry key="S60" value="3.0321535951709384" />
+      <entry key="M2" value="3.7865382782563093" />
+      <entry key="M5" value="6.757157161691456" />
+      <entry key="M10" value="17.446508343878968" />
+      <entry key="M15" value="30.825829291880662" />
+      <entry key="M30" value="67.19529859841367" />
+      <entry key="H1" value="109.69740014860558" />
+      <entry key="H2" value="144.13286224125358" />
+      <entry key="H4" value="166.3927481417882" />
+      <entry key="D1" value="188.2254561324379" />
+      <entry key="W1" value="192.30904547316385" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0002746724816134" />
+      <entry key="S2" value="1.1287371195843623" />
+      <entry key="S5" value="1.4404346870634896" />
+      <entry key="S10" value="1.663652534888167" />
+      <entry key="S30" value="1.8722619361855615" />
+      <entry key="S60" value="1.9340418169429352" />
+      <entry key="M2" value="1.990011155889711" />
+      <entry key="M5" value="3.0261720892506965" />
+      <entry key="M10" value="6.901882049806775" />
+      <entry key="M15" value="11.214552563856905" />
+      <entry key="M30" value="21.437068733723404" />
+      <entry key="H1" value="32.05301662440361" />
+      <entry key="H2" value="40.10232246605696" />
+      <entry key="H4" value="45.12990735524428" />
+      <entry key="D1" value="49.95652216124702" />
+      <entry key="W1" value="50.84924184310026" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.1017172162563536E-6" />
+      <entry key="MS500" value="0.07320451143393623" />
+      <entry key="S2" value="0.6079774878054933" />
+      <entry key="S5" value="1.5518452785182337" />
+      <entry key="S10" value="2.5955113555950615" />
+      <entry key="S30" value="4.0629494119455325" />
+      <entry key="S60" value="4.908207365385214" />
+      <entry key="M2" value="5.745373193823187" />
+      <entry key="M5" value="9.751636233809005" />
+      <entry key="M10" value="24.300395371700883" />
+      <entry key="M15" value="41.985755451529336" />
+      <entry key="M30" value="88.57857634540706" />
+      <entry key="H1" value="141.70974092642612" />
+      <entry key="H2" value="184.2096018842045" />
+      <entry key="H4" value="211.5082223450349" />
+      <entry key="D1" value="238.17930970489053" />
+      <entry key="W1" value="243.15789913332452" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3OB9E7IMFhmlPx6Vy8XANMDSULk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.prediction_helper.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/ML/Development-of-Credit-Risk-Model-using-Classification&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5ff3ec23-a2e0-4870-8f23-f678e05d9778" name="Changes" comment="" />
+      <created>1798605978729</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798605978729</updated>
+      <workItem from="1798605979793" duration="8498000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Development_of_Credit_Risk_Model_using_Classification$prediction_helper.coverage" NAME="prediction_helper Coverage Results" MODIFIED="1798614542390" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+  </component>
+</project>
