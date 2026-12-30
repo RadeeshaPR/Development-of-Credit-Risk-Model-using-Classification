@@ -1,0 +1,27 @@
+# Python 3.12+ required (verified on Python 3.12.10)
+# Note: pandas 3.x is required by credit_risk_model.ipynb (Cell 71 checks dtype == 'str')
+
+# Data manipulation & numerical computing
+numpy==2.5.1
+pandas==3.0.3
+scipy==1.18.0
+
+# Data visualization
+matplotlib==3.11.1
+seaborn==0.13.2
+
+# Machine learning, statistics & hyperparameter tuning
+scikit-learn==1.9.0
+statsmodels==0.15.0
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+optuna==5.1.0
+
+# Model serialization
+joblib==1.5.3
+
+# Web application
+streamlit==1.68.0
+
+# Jupyter Notebook execution
+notebook==7.6.0
